@@ -1,0 +1,12 @@
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\bin\Debug\CafePlus.WinUI.exe.config
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\bin\Debug\CafePlus.WinUI.exe
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\bin\Debug\CafePlus.WinUI.pdb
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.csproj.AssemblyReference.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.Properties.Resources.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.csproj.GenerateResource.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.csproj.CoreCompileInputs.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.exe
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.pdb
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.exe.config
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.Form1.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\CafePlus.WinUI\CafePlus.WinUI\obj\Debug\CafePlus.WinUI.frmMenuList.resources

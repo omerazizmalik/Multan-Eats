@@ -1,0 +1,14 @@
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\bin\Debug\AMS.WinUI.exe.config
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\bin\Debug\AMS.WinUI.exe
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\bin\Debug\AMS.WinUI.pdb
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.csproj.AssemblyReference.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.Properties.Resources.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.csproj.GenerateResource.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.csproj.CoreCompileInputs.cache
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.exe
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.pdb
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.exe.config
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.Form1.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.frmLogin.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.frmPrograms.resources
+D:\OmerAziz\NUML\Fundamentals of DevOps\GithubProjects\Multan-Eats\AMS.WinUI\AMS.WinUI\obj\Debug\AMS.WinUI.frmSearchProgram.resources
