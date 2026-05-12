@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\frmprograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmprograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\frmprograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmprograms.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\frmsearchprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmsearchprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|d:\\omeraziz\\numl\\fundamentals of devops\\githubprojects\\multan-eats\\ams.winui\\ams.winui\\frmsearchprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmsearchprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\ams.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5A51F3A5-B291-4BF6-9C0B-94B3F3AC7FE4}|AMS.WinUI\\AMS.WinUI.csproj|solutionrelative:ams.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{936b24b7-e640-3186-98a7-24307bb298e0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmSearchProgram.cs",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmSearchProgram.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmSearchProgram.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmSearchProgram.cs",
+              "RelativeToolTip": "AMS.WinUI\\frmSearchProgram.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADgvzMAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:53:23.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmSearchProgram.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmSearchProgram.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmSearchProgram.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmSearchProgram.cs [Design]",
+              "RelativeToolTip": "AMS.WinUI\\frmSearchProgram.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:52:45.278Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmPrograms.cs",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmPrograms.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmPrograms.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmPrograms.cs",
+              "RelativeToolTip": "AMS.WinUI\\frmPrograms.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAADgv2AAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:44:24.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmPrograms.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmPrograms.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmPrograms.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmPrograms.cs [Design]",
+              "RelativeToolTip": "AMS.WinUI\\frmPrograms.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:14:53.151Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmLogin.cs",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmLogin.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmLogin.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmLogin.cs",
+              "RelativeToolTip": "AMS.WinUI\\frmLogin.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADgvxkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:05:33.914Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\Form1.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\Form1.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\Form1.cs",
+              "RelativeToolTip": "AMS.WinUI\\Form1.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAIA5wCEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T08:01:47.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLogin.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmLogin.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\frmLogin.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\frmLogin.cs [Design]",
+              "RelativeToolTip": "AMS.WinUI\\frmLogin.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:58:19.555Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\Form1.cs",
+              "RelativeDocumentMoniker": "AMS.WinUI\\Form1.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\AMS.WinUI\\AMS.WinUI\\Form1.cs [Design]",
+              "RelativeToolTip": "AMS.WinUI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T07:51:20.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

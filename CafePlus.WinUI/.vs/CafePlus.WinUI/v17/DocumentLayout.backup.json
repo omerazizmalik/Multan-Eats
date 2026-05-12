@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|d:\\omeraziz\\numl\\fundamentals of devops\\githubprojects\\multan-eats\\cafeplus.winui\\cafeplus.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|solutionrelative:cafeplus.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|d:\\omeraziz\\numl\\fundamentals of devops\\githubprojects\\multan-eats\\cafeplus.winui\\cafeplus.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|solutionrelative:cafeplus.winui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|d:\\omeraziz\\numl\\fundamentals of devops\\githubprojects\\multan-eats\\cafeplus.winui\\cafeplus.winui\\frmmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F11D80E9-60E1-4356-B8DB-1982C72AB821}|CafePlus.WinUI\\CafePlus.WinUI.csproj|solutionrelative:cafeplus.winui\\frmmenulist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{936b24b7-e640-3186-98a7-24307bb298e0}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\Form1.cs",
+              "RelativeDocumentMoniker": "CafePlus.WinUI\\Form1.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\Form1.cs*",
+              "RelativeToolTip": "CafePlus.WinUI\\Form1.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAnwBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:52:59.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMenuList.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\frmMenuList.cs",
+              "RelativeDocumentMoniker": "CafePlus.WinUI\\frmMenuList.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\frmMenuList.cs [Design]*",
+              "RelativeToolTip": "CafePlus.WinUI\\frmMenuList.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:50:03.348Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\Form1.cs",
+              "RelativeDocumentMoniker": "CafePlus.WinUI\\Form1.cs",
+              "ToolTip": "D:\\OmerAziz\\NUML\\Fundamentals of DevOps\\GithubProjects\\Multan-Eats\\CafePlus.WinUI\\CafePlus.WinUI\\Form1.cs [Design]*",
+              "RelativeToolTip": "CafePlus.WinUI\\Form1.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:46:44.674Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
